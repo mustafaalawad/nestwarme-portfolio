@@ -1,0 +1,33 @@
+{
+  "name": "nestwarme-portfolio",
+  "version": "1.0.0",
+  "description": "Nestwärme Portfolio - From Warm Identity to Digital Experience. A vanilla HTML/CSS/JS conversion of the Figma Make project.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000",
+    "dev": "npx live-server --port=8000"
+  },
+  "keywords": [
+    "portfolio",
+    "nestwarme",
+    "figma-make",
+    "html",
+    "css",
+    "javascript",
+    "carousel",
+    "lightbox",
+    "responsive"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/nestwarme-portfolio.git"
+  },
+  "homepage": "https://yourusername.github.io/nestwarme-portfolio",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}

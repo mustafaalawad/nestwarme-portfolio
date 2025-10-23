@@ -1,0 +1,397 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Snicker:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* ===========================================
+     TYPOGRAPHY - Font Families
+     =========================================== */
+  --font-inter: 'Inter', sans-serif;
+  --font-snicker: 'Snicker', sans-serif;
+  --font-roboto-mono: 'Roboto Mono', monospace;
+  
+  /* ===========================================
+     TYPOGRAPHY - Font Sizes
+     =========================================== */
+  --font-size-50: 10px;
+  --font-size-100: 12px;
+  --font-size-200: 14px;
+  --font-size-300: 16px;
+  --font-size-400: 18px;
+  --font-size-500: 24px;
+  --font-size-600: 32px;
+  --font-size-700: 40px;
+  --font-size-800: 48px;
+  --font-size-900: 64px;
+  
+  /* ===========================================
+     TYPOGRAPHY - Line Heights
+     =========================================== */
+  --line-height-xxxs: 12px;
+  --line-height-xxs: 16px;
+  --line-height-xs: 20px;
+  --line-height-s: 22px;
+  --line-height-m: 24px;
+  --line-height-l: 26px;
+  --line-height-xl: 30px;
+  --line-height-xxl: 40px;
+  --line-height-3xl: 48px;
+  --line-height-4xl: 56px;
+  --line-height-5xl: 80px;
+  
+  /* ===========================================
+     TYPOGRAPHY - Font Weights
+     =========================================== */
+  --font-weight-thin: 100;
+  --font-weight-extra-light: 200;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extra-bold: 800;
+  --font-weight-black: 900;
+  
+  /* ===========================================
+     SPACING
+     =========================================== */
+  --spacing-none: 0px;
+  --spacing-xxxs: 2px;
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-s: 12px;
+  --spacing-m: 16px;
+  --spacing-l: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 40px;
+  --spacing-section-s: 32px;
+  --spacing-section-m: 64px;
+  --spacing-section-l: 96px;
+  --spacing-section-xl: 160px;
+  
+  /* ===========================================
+     CORNER RADIUS
+     =========================================== */
+  --corner-s: 4px;
+  --corner-m: 8px;
+  --corner-ring: 12px;
+  --corner-card: 24px;
+  --corner-round: 100px;
+  
+  /* ===========================================
+     COMPONENT SIZES
+     =========================================== */
+  --size-component-xxsmall: 16px;
+  --size-component-xsmall: 24px;
+  --size-component-small: 32px;
+  --size-component-base: 40px;
+  --size-component-large: 48px;
+  --size-component-xlarge: 64px;
+  
+  /* ===========================================
+     ICON SIZES
+     =========================================== */
+  --size-icon-xsmall: 12px;
+  --size-icon-small: 16px;
+  --size-icon-base: 24px;
+  --size-icon-large: 32px;
+  
+  /* ===========================================
+     BASE COLORS - Light Mode
+     =========================================== */
+  
+  /* Solid Gray */
+  --solid-gray-50: rgb(255, 255, 255);
+  --solid-gray-100: rgb(252, 252, 252);
+  --solid-gray-200: rgb(249, 249, 249);
+  --solid-gray-300: rgb(240, 240, 240);
+  --solid-gray-400: rgb(232, 232, 232);
+  --solid-gray-500: rgb(224, 224, 224);
+  --solid-gray-600: rgb(217, 217, 217);
+  --solid-gray-700: rgb(206, 206, 206);
+  --solid-gray-800: rgb(187, 187, 187);
+  --solid-gray-900: rgb(141, 141, 141);
+  --solid-gray-1000: rgb(131, 131, 131);
+  --solid-gray-1100: rgb(100, 100, 100);
+  --solid-gray-1200: rgb(32, 32, 32);
+  
+  /* Solid Orange (Brand) */
+  --solid-orange-100: rgb(254, 252, 251);
+  --solid-orange-200: rgb(255, 247, 237);
+  --solid-orange-300: rgb(255, 239, 214);
+  --solid-orange-400: rgb(255, 223, 181);
+  --solid-orange-500: rgb(255, 209, 154);
+  --solid-orange-600: rgb(255, 193, 130);
+  --solid-orange-700: rgb(245, 174, 115);
+  --solid-orange-800: rgb(236, 148, 85);
+  --solid-orange-900: rgb(247, 107, 21);
+  --solid-orange-1000: rgb(239, 95, 0);
+  --solid-orange-1100: rgb(204, 78, 0);
+  --solid-orange-1200: rgb(88, 45, 29);
+  
+  /* Solid Blue */
+  --solid-blue-100: rgb(251, 253, 255);
+  --solid-blue-200: rgb(244, 250, 255);
+  --solid-blue-300: rgb(230, 244, 254);
+  --solid-blue-400: rgb(213, 239, 255);
+  --solid-blue-500: rgb(194, 229, 255);
+  --solid-blue-600: rgb(172, 216, 252);
+  --solid-blue-700: rgb(142, 200, 246);
+  --solid-blue-800: rgb(94, 177, 239);
+  --solid-blue-900: rgb(0, 144, 255);
+  --solid-blue-1000: rgb(5, 136, 240);
+  --solid-blue-1100: rgb(13, 116, 206);
+  
+  /* Solid Teal */
+  --solid-teal-100: rgb(250, 254, 253);
+  --solid-teal-200: rgb(243, 251, 249);
+  --solid-teal-300: rgb(224, 248, 243);
+  --solid-teal-400: rgb(204, 243, 234);
+  --solid-teal-500: rgb(184, 234, 224);
+  --solid-teal-600: rgb(161, 222, 210);
+  --solid-teal-700: rgb(131, 205, 193);
+  --solid-teal-800: rgb(83, 185, 171);
+  --solid-teal-900: rgb(18, 165, 148);
+  
+  /* Solid Green */
+  --solid-green-100: rgb(251, 254, 252);
+  --solid-green-200: rgb(244, 251, 246);
+  --solid-green-300: rgb(230, 247, 235);
+  --solid-green-400: rgb(214, 241, 223);
+  --solid-green-500: rgb(196, 232, 209);
+  --solid-green-600: rgb(173, 221, 192);
+  --solid-green-700: rgb(142, 206, 170);
+  --solid-green-800: rgb(91, 185, 139);
+  --solid-green-900: rgb(48, 164, 108);
+  --solid-green-1000: rgb(43, 154, 102);
+  --solid-green-1100: rgb(33, 131, 88);
+  
+  /* Solid Red */
+  --solid-red-100: rgb(255, 235, 231);
+  --solid-red-200: rgb(255, 247, 247);
+  --solid-red-300: rgb(254, 235, 236);
+  --solid-red-400: rgb(255, 219, 221);
+  --solid-red-500: rgb(255, 205, 207);
+  --solid-red-600: rgb(253, 189, 191);
+  --solid-red-700: rgb(244, 169, 170);
+  --solid-red-800: rgb(235, 142, 144);
+  --solid-red-900: rgb(229, 72, 77);
+  --solid-red-1000: rgb(220, 62, 66);
+  --solid-red-1100: rgb(206, 44, 49);
+  
+  /* Solid Amber */
+  --solid-amber-100: rgb(248, 238, 213);
+  --solid-amber-200: rgb(255, 249, 188);
+  --solid-amber-300: rgb(255, 247, 150);
+  --solid-amber-400: rgb(255, 238, 112);
+  --solid-amber-500: rgb(255, 235, 71);
+  --solid-amber-600: rgb(251, 219, 63);
+  --solid-amber-700: rgb(241, 194, 46);
+  --solid-amber-800: rgb(220, 157, 16);
+  --solid-amber-900: rgb(255, 197, 17);
+  --solid-amber-1000: rgb(235, 178, 0);
+  --solid-amber-1100: rgb(200, 150, 0);
+  
+  /* ===========================================
+     SEMANTIC COLORS - Text
+     =========================================== */
+  --text-default: var(--solid-gray-1200);
+  --text-secondary: rgba(0, 0, 0, 0.6);
+  --text-tertiary: rgba(0, 0, 0, 0.4);
+  --text-subtle: var(--solid-gray-1100);
+  --text-disabled: rgba(0, 0, 0, 0.27);
+  --text-inverse: var(--solid-gray-50);
+  --text-inverse-subtle: var(--solid-gray-600);
+  --text-brand-bold: var(--solid-orange-900);
+  --text-link: var(--solid-blue-900);
+  --text-success: var(--solid-green-900);
+  --text-danger: var(--solid-red-1000);
+  --text-warning: var(--solid-orange-1000);
+  
+  /* ===========================================
+     SEMANTIC COLORS - Background
+     =========================================== */
+  --bg-surface-default: var(--solid-gray-50);
+  --bg-surface-secondary: var(--solid-gray-200);
+  --bg-surface-tertiary: var(--solid-gray-400);
+  --bg-surface-hover: var(--solid-gray-200);
+  --bg-surface-selected: var(--solid-orange-300);
+  --bg-brand-primary: var(--solid-orange-900);
+  --bg-brand-hover: var(--solid-orange-1000);
+  --bg-brand-subtle: var(--solid-orange-300);
+  --bg-neutral: rgba(192, 64, 0, 0.03);
+  --bg-neutral-hover: rgba(255, 142, 0, 0.07);
+  
+  /* ===========================================
+     SEMANTIC COLORS - Border
+     =========================================== */
+  --border-subtle: var(--solid-gray-400);
+  --border-bold: var(--solid-gray-1200);
+  --border-brand: var(--solid-orange-900);
+  --border-focus: var(--solid-orange-700);
+  
+  /* ===========================================
+     SEMANTIC COLORS - Icon
+     =========================================== */
+  --icon-default: rgba(0, 0, 0, 0.94);
+  --icon-secondary: rgba(0, 0, 0, 0.6);
+  --icon-subtle: var(--solid-gray-600);
+  --icon-brand: var(--solid-orange-900);
+  
+  /* ===========================================
+     ShadCN Compatibility Tokens
+     =========================================== */
+  --background: var(--bg-surface-default);
+  --foreground: var(--text-default);
+  --card: var(--bg-surface-default);
+  --card-foreground: var(--text-default);
+  --popover: rgb(32, 32, 32);
+  --popover-foreground: rgb(255, 255, 255);
+  --primary: var(--solid-orange-900);
+  --primary-foreground: rgb(255, 255, 255);
+  --secondary: var(--solid-blue-900);
+  --secondary-foreground: rgb(255, 255, 255);
+  --muted: rgba(0, 0, 0, 0.01);
+  --muted-foreground: rgb(32, 32, 32);
+  --accent: var(--solid-blue-700);
+  --accent-foreground: rgb(255, 255, 255);
+  --destructive: var(--solid-red-1000);
+  --destructive-foreground: rgb(255, 255, 255);
+  --border: var(--border-subtle);
+  --input: rgba(255, 255, 255, 0.85);
+  --input-background: rgba(255, 255, 255, 0.85);
+  --ring: var(--solid-blue-700);
+  --radius: var(--corner-m);
+  --radius-sm: var(--corner-s);
+}
+
+@theme inline {
+  /* Colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  
+  /* Semantic colors for Tailwind */
+  --color-text-default: var(--text-default);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-brand: var(--text-brand-bold);
+  --color-bg-brand: var(--bg-brand-primary);
+  --color-bg-brand-subtle: var(--bg-brand-subtle);
+  --color-bg-neutral: var(--bg-neutral);
+  --color-border-brand: var(--border-brand);
+  
+  /* Radius */
+  --radius-sm: var(--radius-sm);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-card: var(--corner-card);
+  --radius-round: var(--corner-round);
+  
+  /* Spacing (for Tailwind) */
+  --spacing-0: var(--spacing-none);
+  --spacing-1: var(--spacing-xxxs);
+  --spacing-2: var(--spacing-xxs);
+  --spacing-3: var(--spacing-xs);
+  --spacing-4: var(--spacing-s);
+  --spacing-5: var(--spacing-m);
+  --spacing-6: var(--spacing-l);
+  --spacing-7: var(--spacing-xl);
+  --spacing-8: var(--spacing-xxl);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-inter);
+  }
+}
+
+/**
+ * Base typography using design system tokens
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-family: var(--font-snicker);
+      font-size: var(--font-size-800);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-4xl);
+    }
+
+    h2 {
+      font-family: var(--font-snicker);
+      font-size: var(--font-size-600);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-xxl);
+    }
+
+    h3 {
+      font-family: var(--font-inter);
+      font-size: var(--font-size-500);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-xl);
+    }
+
+    h4 {
+      font-family: var(--font-inter);
+      font-size: var(--font-size-400);
+      font-weight: var(--font-weight-semibold);
+      line-height: var(--line-height-l);
+    }
+
+    p {
+      font-family: var(--font-inter);
+      font-size: var(--font-size-300);
+      font-weight: var(--font-weight-regular);
+      line-height: var(--line-height-m);
+    }
+
+    label {
+      font-family: var(--font-inter);
+      font-size: var(--font-size-200);
+      font-weight: var(--font-weight-regular);
+      line-height: var(--line-height-xs);
+    }
+
+    button {
+      font-family: var(--font-inter);
+      font-size: var(--font-size-300);
+      font-weight: var(--font-weight-medium);
+      line-height: var(--line-height-m);
+    }
+
+    input {
+      font-family: var(--font-inter);
+      font-size: var(--font-size-300);
+      font-weight: var(--font-weight-regular);
+      line-height: var(--line-height-m);
+    }
+  }
+}
+
+html {
+  font-size: 16px;
+}

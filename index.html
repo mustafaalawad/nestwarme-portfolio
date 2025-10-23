@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nestwärme Portfolio - From Warm Identity to Digital Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Snicker:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <main class="main-content">
+            <!-- Hero Title Section -->
+            <div class="hero-section">
+                <div class="hero-title">
+                    <h1>From Warm Identity to Digital Experience.</h1>
+                </div>
+                <div class="hero-title">
+                    <h1>Discover the Nestwärme Story</h1>
+                </div>
+            </div>
+
+            <div class="content-grid">
+                <!-- Left column - Navigation (30%) -->
+                <div class="navigation-column">
+                    <div class="navigation-container">
+                        <!-- Progress Bar -->
+                        <div class="progress-bar-container">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                                <div class="progress-dots" id="progressDots"></div>
+                            </div>
+                        </div>
+
+                        <!-- Accordion Navigation -->
+                        <div class="accordion-navigation" id="accordionNavigation">
+                            <!-- Sections will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right column - Carousel (70%) -->
+                <div class="carousel-column">
+                    <div class="carousel-container">
+                        <div class="carousel-content" id="carouselContent">
+                            <!-- Carousel content will be populated by JavaScript -->
+                        </div>
+                        
+                        <!-- Carousel Controls -->
+                        <div class="carousel-controls" id="carouselControls">
+                            <div class="pagination-info">
+                                <div class="pagination-dots" id="paginationDots"></div>
+                                <div class="pagination-text" id="paginationText">1 / 1</div>
+                            </div>
+                            <div class="navigation-arrows">
+                                <button class="nav-button prev-button" id="prevButton" aria-label="Previous slide">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="15,18 9,12 15,6"></polyline>
+                                    </svg>
+                                </button>
+                                <button class="nav-button next-button" id="nextButton" aria-label="Next slide">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="9,18 15,12 9,6"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alert Section -->
+            <div class="alert-section">
+                <div class="alert-content">
+                    <div class="alert-header">
+                        <svg class="alert-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                        <h3>Explore the Live Website</h3>
+                    </div>
+                    <div class="alert-description">
+                        <p>Curious to see how it all comes together? Explore the live Nestwärme website and experience the full system in action — from registration to design details.</p>
+                    </div>
+                    <button class="alert-button" onclick="window.open('https://nest-waerme.ch', '_blank')">
+                        Visit Website
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15,3 21,3 21,9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            
+            <div class="lightbox-image-container">
+                <img class="lightbox-image" id="lightboxImage" alt="Lightbox image">
+                <div class="lightbox-title" id="lightboxTitle"></div>
+            </div>
+            
+            <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15,18 9,12 15,6"></polyline>
+                </svg>
+            </button>
+            
+            <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9,18 15,12 9,6"></polyline>
+                </svg>
+            </button>
+            
+            <div class="lightbox-pagination" id="lightboxPagination">1 / 1</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
